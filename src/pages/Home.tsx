@@ -3,6 +3,7 @@ import HeroSection from '../components/HeroSection'
 import FeaturesSection from '../components/FeaturesSection'
 import FeaturedCars from '../components/FeaturedCars'
 import Footer from '../components/Footer'
+import heroImg from '../assets/hero.jpg'
 
 export default function Home() {
     return (
@@ -10,7 +11,7 @@ export default function Home() {
 
             {/* Hero */}
             <div className="relative h-screen overflow-hidden">
-                <img src="/src/assets/hero.jpg" className="absolute inset-0 w-full h-full object-cover" />
+                <img src={heroImg} className="absolute inset-0 w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-black/65 backdrop-blur-sm" />
                 <Navbar />
                 <HeroSection />
